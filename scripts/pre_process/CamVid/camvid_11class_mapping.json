@@ -1,0 +1,371 @@
+{
+  "target_classes": [
+    {
+      "target_id": 0,
+      "target_name": "Sky"
+    },
+    {
+      "target_id": 1,
+      "target_name": "Building"
+    },
+    {
+      "target_id": 2,
+      "target_name": "Pole"
+    },
+    {
+      "target_id": 3,
+      "target_name": "Road"
+    },
+    {
+      "target_id": 4,
+      "target_name": "Sidewalk"
+    },
+    {
+      "target_id": 5,
+      "target_name": "Tree"
+    },
+    {
+      "target_id": 6,
+      "target_name": "SignSymbol"
+    },
+    {
+      "target_id": 7,
+      "target_name": "Fence"
+    },
+    {
+      "target_id": 8,
+      "target_name": "Car"
+    },
+    {
+      "target_id": 9,
+      "target_name": "Pedestrian"
+    },
+    {
+      "target_id": 10,
+      "target_name": "Bicyclist"
+    }
+  ],
+  "ignore_index": 255,
+  "original_to_target": [
+    {
+      "original_name": "Animal",
+      "rgb": [
+        64,
+        128,
+        64
+      ],
+      "target_name": "ignore",
+      "target_id": 255
+    },
+    {
+      "original_name": "Archway",
+      "rgb": [
+        192,
+        0,
+        128
+      ],
+      "target_name": "ignore",
+      "target_id": 255
+    },
+    {
+      "original_name": "Bicyclist",
+      "rgb": [
+        0,
+        128,
+        192
+      ],
+      "target_name": "Bicyclist",
+      "target_id": 10
+    },
+    {
+      "original_name": "Bridge",
+      "rgb": [
+        0,
+        128,
+        64
+      ],
+      "target_name": "ignore",
+      "target_id": 255
+    },
+    {
+      "original_name": "Building",
+      "rgb": [
+        128,
+        0,
+        0
+      ],
+      "target_name": "Building",
+      "target_id": 1
+    },
+    {
+      "original_name": "Car",
+      "rgb": [
+        64,
+        0,
+        128
+      ],
+      "target_name": "Car",
+      "target_id": 8
+    },
+    {
+      "original_name": "CartLuggagePram",
+      "rgb": [
+        64,
+        0,
+        192
+      ],
+      "target_name": "ignore",
+      "target_id": 255
+    },
+    {
+      "original_name": "Child",
+      "rgb": [
+        192,
+        128,
+        64
+      ],
+      "target_name": "ignore",
+      "target_id": 255
+    },
+    {
+      "original_name": "Column_Pole",
+      "rgb": [
+        192,
+        192,
+        128
+      ],
+      "target_name": "Pole",
+      "target_id": 2
+    },
+    {
+      "original_name": "Fence",
+      "rgb": [
+        64,
+        64,
+        128
+      ],
+      "target_name": "Fence",
+      "target_id": 7
+    },
+    {
+      "original_name": "LaneMkgsDriv",
+      "rgb": [
+        128,
+        0,
+        192
+      ],
+      "target_name": "ignore",
+      "target_id": 255
+    },
+    {
+      "original_name": "LaneMkgsNonDriv",
+      "rgb": [
+        192,
+        0,
+        64
+      ],
+      "target_name": "ignore",
+      "target_id": 255
+    },
+    {
+      "original_name": "Misc_Text",
+      "rgb": [
+        128,
+        128,
+        64
+      ],
+      "target_name": "ignore",
+      "target_id": 255
+    },
+    {
+      "original_name": "MotorcycleScooter",
+      "rgb": [
+        192,
+        0,
+        192
+      ],
+      "target_name": "ignore",
+      "target_id": 255
+    },
+    {
+      "original_name": "OtherMoving",
+      "rgb": [
+        128,
+        64,
+        64
+      ],
+      "target_name": "ignore",
+      "target_id": 255
+    },
+    {
+      "original_name": "ParkingBlock",
+      "rgb": [
+        64,
+        192,
+        128
+      ],
+      "target_name": "ignore",
+      "target_id": 255
+    },
+    {
+      "original_name": "Pedestrian",
+      "rgb": [
+        64,
+        64,
+        0
+      ],
+      "target_name": "Pedestrian",
+      "target_id": 9
+    },
+    {
+      "original_name": "Road",
+      "rgb": [
+        128,
+        64,
+        128
+      ],
+      "target_name": "Road",
+      "target_id": 3
+    },
+    {
+      "original_name": "RoadShoulder",
+      "rgb": [
+        128,
+        128,
+        192
+      ],
+      "target_name": "ignore",
+      "target_id": 255
+    },
+    {
+      "original_name": "Sidewalk",
+      "rgb": [
+        0,
+        0,
+        192
+      ],
+      "target_name": "Sidewalk",
+      "target_id": 4
+    },
+    {
+      "original_name": "SignSymbol",
+      "rgb": [
+        192,
+        128,
+        128
+      ],
+      "target_name": "SignSymbol",
+      "target_id": 6
+    },
+    {
+      "original_name": "Sky",
+      "rgb": [
+        128,
+        128,
+        128
+      ],
+      "target_name": "Sky",
+      "target_id": 0
+    },
+    {
+      "original_name": "SUVPickupTruck",
+      "rgb": [
+        64,
+        128,
+        192
+      ],
+      "target_name": "ignore",
+      "target_id": 255
+    },
+    {
+      "original_name": "TrafficCone",
+      "rgb": [
+        0,
+        0,
+        64
+      ],
+      "target_name": "ignore",
+      "target_id": 255
+    },
+    {
+      "original_name": "TrafficLight",
+      "rgb": [
+        0,
+        64,
+        64
+      ],
+      "target_name": "ignore",
+      "target_id": 255
+    },
+    {
+      "original_name": "Train",
+      "rgb": [
+        192,
+        64,
+        128
+      ],
+      "target_name": "ignore",
+      "target_id": 255
+    },
+    {
+      "original_name": "Tree",
+      "rgb": [
+        128,
+        128,
+        0
+      ],
+      "target_name": "Tree",
+      "target_id": 5
+    },
+    {
+      "original_name": "Truck_Bus",
+      "rgb": [
+        192,
+        128,
+        192
+      ],
+      "target_name": "ignore",
+      "target_id": 255
+    },
+    {
+      "original_name": "Tunnel",
+      "rgb": [
+        64,
+        0,
+        64
+      ],
+      "target_name": "ignore",
+      "target_id": 255
+    },
+    {
+      "original_name": "VegetationMisc",
+      "rgb": [
+        192,
+        192,
+        0
+      ],
+      "target_name": "ignore",
+      "target_id": 255
+    },
+    {
+      "original_name": "Void",
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "target_name": "ignore",
+      "target_id": 255
+    },
+    {
+      "original_name": "Wall",
+      "rgb": [
+        64,
+        192,
+        0
+      ],
+      "target_name": "ignore",
+      "target_id": 255
+    }
+  ]
+}

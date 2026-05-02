@@ -1,0 +1,2154 @@
+{
+  "dataset": "CamVid",
+  "task": "convert original RGB masks to 11-class masks",
+  "input_root": "seg_2d_datasets\\CamVid",
+  "output_root": "seg_2d_datasets\\CamVid_11class",
+  "ignore_index": 255,
+  "target_classes": [
+    "Sky",
+    "Building",
+    "Pole",
+    "Road",
+    "Sidewalk",
+    "Tree",
+    "SignSymbol",
+    "Fence",
+    "Car",
+    "Pedestrian",
+    "Bicyclist"
+  ],
+  "num_target_classes": 11,
+  "copy_images": true,
+  "split_summaries": [
+    {
+      "split": "train",
+      "input_image_dir": "seg_2d_datasets\\CamVid\\train",
+      "input_label_dir": "seg_2d_datasets\\CamVid\\train_labels",
+      "output_image_dir": "seg_2d_datasets\\CamVid_11class\\train",
+      "output_label_dir": "seg_2d_datasets\\CamVid_11class\\train_labels",
+      "copy_images": true,
+      "match_report": {
+        "image_dir": "seg_2d_datasets\\CamVid\\train",
+        "label_dir": "seg_2d_datasets\\CamVid\\train_labels",
+        "num_images": 369,
+        "num_labels": 369,
+        "num_matched_pairs": 369,
+        "num_missing_labels": 0,
+        "num_extra_labels": 0,
+        "missing_labels_preview": [],
+        "extra_labels_preview": [],
+        "image_file_preview": [
+          "0001TP_009210.png",
+          "0001TP_009240.png",
+          "0001TP_009390.png",
+          "0001TP_009420.png",
+          "0001TP_009450.png",
+          "0001TP_009480.png",
+          "0001TP_009510.png",
+          "0001TP_009540.png",
+          "0001TP_009690.png",
+          "0001TP_009720.png"
+        ],
+        "label_file_preview": [
+          "0001TP_009210_L.png",
+          "0001TP_009240_L.png",
+          "0001TP_009390_L.png",
+          "0001TP_009420_L.png",
+          "0001TP_009450_L.png",
+          "0001TP_009480_L.png",
+          "0001TP_009510_L.png",
+          "0001TP_009540_L.png",
+          "0001TP_009690_L.png",
+          "0001TP_009720_L.png"
+        ],
+        "normalized_image_stem_preview": [
+          "0001TP_009210",
+          "0001TP_009240",
+          "0001TP_009390",
+          "0001TP_009420",
+          "0001TP_009450",
+          "0001TP_009480",
+          "0001TP_009510",
+          "0001TP_009540",
+          "0001TP_009690",
+          "0001TP_009720"
+        ],
+        "normalized_label_stem_preview": [
+          "0001TP_009210",
+          "0001TP_009240",
+          "0001TP_009390",
+          "0001TP_009420",
+          "0001TP_009450",
+          "0001TP_009480",
+          "0001TP_009510",
+          "0001TP_009540",
+          "0001TP_009690",
+          "0001TP_009720"
+        ],
+        "is_one_to_one": true
+      },
+      "num_processed_pairs": 369,
+      "total_original_pixels": 255052800,
+      "total_converted_pixels": 255052800,
+      "original_pixel_sum_from_classes": 255052800,
+      "target_pixel_sum_from_classes": 255052800,
+      "pixel_total_consistent": true,
+      "total_unknown_color_pixels": 0,
+      "unknown_colors": [],
+      "num_unknown_colors": 0,
+      "original_class_stats": {
+        "Animal": {
+          "pixel_count": 12045,
+          "image_count": 12
+        },
+        "Archway": {
+          "pixel_count": 119888,
+          "image_count": 65
+        },
+        "Bicyclist": {
+          "pixel_count": 1206357,
+          "image_count": 179
+        },
+        "Bridge": {
+          "pixel_count": 108089,
+          "image_count": 5
+        },
+        "Building": {
+          "pixel_count": 58191107,
+          "image_count": 363
+        },
+        "Car": {
+          "pixel_count": 7954394,
+          "image_count": 333
+        },
+        "CartLuggagePram": {
+          "pixel_count": 66140,
+          "image_count": 119
+        },
+        "Child": {
+          "pixel_count": 79955,
+          "image_count": 94
+        },
+        "Column_Pole": {
+          "pixel_count": 2641708,
+          "image_count": 367
+        },
+        "Fence": {
+          "pixel_count": 4264601,
+          "image_count": 212
+        },
+        "LaneMkgsDriv": {
+          "pixel_count": 4767634,
+          "image_count": 366
+        },
+        "LaneMkgsNonDriv": {
+          "pixel_count": 28591,
+          "image_count": 11
+        },
+        "Misc_Text": {
+          "pixel_count": 1673702,
+          "image_count": 317
+        },
+        "MotorcycleScooter": {
+          "pixel_count": 14074,
+          "image_count": 7
+        },
+        "OtherMoving": {
+          "pixel_count": 1196853,
+          "image_count": 239
+        },
+        "ParkingBlock": {
+          "pixel_count": 898329,
+          "image_count": 102
+        },
+        "Pedestrian": {
+          "pixel_count": 1579269,
+          "image_count": 332
+        },
+        "Road": {
+          "pixel_count": 72804241,
+          "image_count": 369
+        },
+        "RoadShoulder": {
+          "pixel_count": 620615,
+          "image_count": 33
+        },
+        "Sidewalk": {
+          "pixel_count": 17412640,
+          "image_count": 353
+        },
+        "SignSymbol": {
+          "pixel_count": 330974,
+          "image_count": 233
+        },
+        "Sky": {
+          "pixel_count": 38573751,
+          "image_count": 367
+        },
+        "SUVPickupTruck": {
+          "pixel_count": 1349654,
+          "image_count": 124
+        },
+        "TrafficCone": {
+          "pixel_count": 9874,
+          "image_count": 13
+        },
+        "TrafficLight": {
+          "pixel_count": 925123,
+          "image_count": 229
+        },
+        "Train": {
+          "pixel_count": 0,
+          "image_count": 0
+        },
+        "Tree": {
+          "pixel_count": 25820691,
+          "image_count": 329
+        },
+        "Truck_Bus": {
+          "pixel_count": 476318,
+          "image_count": 86
+        },
+        "Tunnel": {
+          "pixel_count": 4,
+          "image_count": 1
+        },
+        "VegetationMisc": {
+          "pixel_count": 2090713,
+          "image_count": 156
+        },
+        "Void": {
+          "pixel_count": 6693505,
+          "image_count": 369
+        },
+        "Wall": {
+          "pixel_count": 3141961,
+          "image_count": 241
+        }
+      },
+      "target_class_stats": {
+        "Sky": {
+          "class_id": 0,
+          "pixel_count": 38573751,
+          "image_count": 367
+        },
+        "Building": {
+          "class_id": 1,
+          "pixel_count": 58191107,
+          "image_count": 363
+        },
+        "Pole": {
+          "class_id": 2,
+          "pixel_count": 2641708,
+          "image_count": 367
+        },
+        "Road": {
+          "class_id": 3,
+          "pixel_count": 72804241,
+          "image_count": 369
+        },
+        "Sidewalk": {
+          "class_id": 4,
+          "pixel_count": 17412640,
+          "image_count": 353
+        },
+        "Tree": {
+          "class_id": 5,
+          "pixel_count": 25820691,
+          "image_count": 329
+        },
+        "SignSymbol": {
+          "class_id": 6,
+          "pixel_count": 330974,
+          "image_count": 233
+        },
+        "Fence": {
+          "class_id": 7,
+          "pixel_count": 4264601,
+          "image_count": 212
+        },
+        "Car": {
+          "class_id": 8,
+          "pixel_count": 7954394,
+          "image_count": 333
+        },
+        "Pedestrian": {
+          "class_id": 9,
+          "pixel_count": 1579269,
+          "image_count": 332
+        },
+        "Bicyclist": {
+          "class_id": 10,
+          "pixel_count": 1206357,
+          "image_count": 179
+        },
+        "ignore": {
+          "class_id": 255,
+          "pixel_count": 24273067,
+          "image_count": 369
+        }
+      }
+    },
+    {
+      "split": "val",
+      "input_image_dir": "seg_2d_datasets\\CamVid\\val",
+      "input_label_dir": "seg_2d_datasets\\CamVid\\val_labels",
+      "output_image_dir": "seg_2d_datasets\\CamVid_11class\\val",
+      "output_label_dir": "seg_2d_datasets\\CamVid_11class\\val_labels",
+      "copy_images": true,
+      "match_report": {
+        "image_dir": "seg_2d_datasets\\CamVid\\val",
+        "label_dir": "seg_2d_datasets\\CamVid\\val_labels",
+        "num_images": 100,
+        "num_labels": 100,
+        "num_matched_pairs": 100,
+        "num_missing_labels": 0,
+        "num_extra_labels": 0,
+        "missing_labels_preview": [],
+        "extra_labels_preview": [],
+        "image_file_preview": [
+          "0001TP_009030.png",
+          "0001TP_009060.png",
+          "0001TP_009270.png",
+          "0001TP_009300.png",
+          "0001TP_009870.png",
+          "0001TP_009900.png",
+          "0001TP_009930.png",
+          "0001TP_009960.png",
+          "0006R0_f01050.png",
+          "0006R0_f01080.png"
+        ],
+        "label_file_preview": [
+          "0001TP_009030_L.png",
+          "0001TP_009060_L.png",
+          "0001TP_009270_L.png",
+          "0001TP_009300_L.png",
+          "0001TP_009870_L.png",
+          "0001TP_009900_L.png",
+          "0001TP_009930_L.png",
+          "0001TP_009960_L.png",
+          "0006R0_f01050_L.png",
+          "0006R0_f01080_L.png"
+        ],
+        "normalized_image_stem_preview": [
+          "0001TP_009030",
+          "0001TP_009060",
+          "0001TP_009270",
+          "0001TP_009300",
+          "0001TP_009870",
+          "0001TP_009900",
+          "0001TP_009930",
+          "0001TP_009960",
+          "0006R0_f01050",
+          "0006R0_f01080"
+        ],
+        "normalized_label_stem_preview": [
+          "0001TP_009030",
+          "0001TP_009060",
+          "0001TP_009270",
+          "0001TP_009300",
+          "0001TP_009870",
+          "0001TP_009900",
+          "0001TP_009930",
+          "0001TP_009960",
+          "0006R0_f01050",
+          "0006R0_f01080"
+        ],
+        "is_one_to_one": true
+      },
+      "num_processed_pairs": 100,
+      "total_original_pixels": 69120000,
+      "total_converted_pixels": 69120000,
+      "original_pixel_sum_from_classes": 69120000,
+      "target_pixel_sum_from_classes": 69120000,
+      "pixel_total_consistent": true,
+      "total_unknown_color_pixels": 0,
+      "unknown_colors": [],
+      "num_unknown_colors": 0,
+      "original_class_stats": {
+        "Animal": {
+          "pixel_count": 2292,
+          "image_count": 4
+        },
+        "Archway": {
+          "pixel_count": 156904,
+          "image_count": 24
+        },
+        "Bicyclist": {
+          "pixel_count": 336051,
+          "image_count": 49
+        },
+        "Bridge": {
+          "pixel_count": 19639,
+          "image_count": 2
+        },
+        "Building": {
+          "pixel_count": 15496688,
+          "image_count": 98
+        },
+        "Car": {
+          "pixel_count": 2498458,
+          "image_count": 90
+        },
+        "CartLuggagePram": {
+          "pixel_count": 26482,
+          "image_count": 32
+        },
+        "Child": {
+          "pixel_count": 14177,
+          "image_count": 24
+        },
+        "Column_Pole": {
+          "pixel_count": 688926,
+          "image_count": 100
+        },
+        "Fence": {
+          "pixel_count": 877159,
+          "image_count": 56
+        },
+        "LaneMkgsDriv": {
+          "pixel_count": 1179841,
+          "image_count": 99
+        },
+        "LaneMkgsNonDriv": {
+          "pixel_count": 33768,
+          "image_count": 5
+        },
+        "Misc_Text": {
+          "pixel_count": 415330,
+          "image_count": 84
+        },
+        "MotorcycleScooter": {
+          "pixel_count": 4346,
+          "image_count": 3
+        },
+        "OtherMoving": {
+          "pixel_count": 252953,
+          "image_count": 62
+        },
+        "ParkingBlock": {
+          "pixel_count": 169067,
+          "image_count": 25
+        },
+        "Pedestrian": {
+          "pixel_count": 420746,
+          "image_count": 90
+        },
+        "Road": {
+          "pixel_count": 19889853,
+          "image_count": 100
+        },
+        "RoadShoulder": {
+          "pixel_count": 275909,
+          "image_count": 9
+        },
+        "Sidewalk": {
+          "pixel_count": 4131573,
+          "image_count": 95
+        },
+        "SignSymbol": {
+          "pixel_count": 76051,
+          "image_count": 64
+        },
+        "Sky": {
+          "pixel_count": 10835168,
+          "image_count": 100
+        },
+        "SUVPickupTruck": {
+          "pixel_count": 512933,
+          "image_count": 40
+        },
+        "TrafficCone": {
+          "pixel_count": 4303,
+          "image_count": 4
+        },
+        "TrafficLight": {
+          "pixel_count": 293754,
+          "image_count": 70
+        },
+        "Train": {
+          "pixel_count": 0,
+          "image_count": 0
+        },
+        "Tree": {
+          "pixel_count": 7058225,
+          "image_count": 92
+        },
+        "Truck_Bus": {
+          "pixel_count": 293946,
+          "image_count": 28
+        },
+        "Tunnel": {
+          "pixel_count": 0,
+          "image_count": 0
+        },
+        "VegetationMisc": {
+          "pixel_count": 651882,
+          "image_count": 42
+        },
+        "Void": {
+          "pixel_count": 1680355,
+          "image_count": 100
+        },
+        "Wall": {
+          "pixel_count": 823221,
+          "image_count": 71
+        }
+      },
+      "target_class_stats": {
+        "Sky": {
+          "class_id": 0,
+          "pixel_count": 10835168,
+          "image_count": 100
+        },
+        "Building": {
+          "class_id": 1,
+          "pixel_count": 15496688,
+          "image_count": 98
+        },
+        "Pole": {
+          "class_id": 2,
+          "pixel_count": 688926,
+          "image_count": 100
+        },
+        "Road": {
+          "class_id": 3,
+          "pixel_count": 19889853,
+          "image_count": 100
+        },
+        "Sidewalk": {
+          "class_id": 4,
+          "pixel_count": 4131573,
+          "image_count": 95
+        },
+        "Tree": {
+          "class_id": 5,
+          "pixel_count": 7058225,
+          "image_count": 92
+        },
+        "SignSymbol": {
+          "class_id": 6,
+          "pixel_count": 76051,
+          "image_count": 64
+        },
+        "Fence": {
+          "class_id": 7,
+          "pixel_count": 877159,
+          "image_count": 56
+        },
+        "Car": {
+          "class_id": 8,
+          "pixel_count": 2498458,
+          "image_count": 90
+        },
+        "Pedestrian": {
+          "class_id": 9,
+          "pixel_count": 420746,
+          "image_count": 90
+        },
+        "Bicyclist": {
+          "class_id": 10,
+          "pixel_count": 336051,
+          "image_count": 49
+        },
+        "ignore": {
+          "class_id": 255,
+          "pixel_count": 6811102,
+          "image_count": 100
+        }
+      }
+    },
+    {
+      "split": "test",
+      "input_image_dir": "seg_2d_datasets\\CamVid\\test",
+      "input_label_dir": "seg_2d_datasets\\CamVid\\test_labels",
+      "output_image_dir": "seg_2d_datasets\\CamVid_11class\\test",
+      "output_label_dir": "seg_2d_datasets\\CamVid_11class\\test_labels",
+      "copy_images": true,
+      "match_report": {
+        "image_dir": "seg_2d_datasets\\CamVid\\test",
+        "label_dir": "seg_2d_datasets\\CamVid\\test_labels",
+        "num_images": 232,
+        "num_labels": 232,
+        "num_matched_pairs": 232,
+        "num_missing_labels": 0,
+        "num_extra_labels": 0,
+        "missing_labels_preview": [],
+        "extra_labels_preview": [],
+        "image_file_preview": [
+          "0001TP_006690.png",
+          "0001TP_006720.png",
+          "0001TP_006750.png",
+          "0001TP_006780.png",
+          "0001TP_006810.png",
+          "0001TP_006840.png",
+          "0001TP_006870.png",
+          "0001TP_006900.png",
+          "0001TP_006930.png",
+          "0001TP_006960.png"
+        ],
+        "label_file_preview": [
+          "0001TP_006690_L.png",
+          "0001TP_006720_L.png",
+          "0001TP_006750_L.png",
+          "0001TP_006780_L.png",
+          "0001TP_006810_L.png",
+          "0001TP_006840_L.png",
+          "0001TP_006870_L.png",
+          "0001TP_006900_L.png",
+          "0001TP_006930_L.png",
+          "0001TP_006960_L.png"
+        ],
+        "normalized_image_stem_preview": [
+          "0001TP_006690",
+          "0001TP_006720",
+          "0001TP_006750",
+          "0001TP_006780",
+          "0001TP_006810",
+          "0001TP_006840",
+          "0001TP_006870",
+          "0001TP_006900",
+          "0001TP_006930",
+          "0001TP_006960"
+        ],
+        "normalized_label_stem_preview": [
+          "0001TP_006690",
+          "0001TP_006720",
+          "0001TP_006750",
+          "0001TP_006780",
+          "0001TP_006810",
+          "0001TP_006840",
+          "0001TP_006870",
+          "0001TP_006900",
+          "0001TP_006930",
+          "0001TP_006960"
+        ],
+        "is_one_to_one": true
+      },
+      "num_processed_pairs": 232,
+      "total_original_pixels": 160358400,
+      "total_converted_pixels": 160358400,
+      "original_pixel_sum_from_classes": 160358225,
+      "target_pixel_sum_from_classes": 160358400,
+      "pixel_total_consistent": false,
+      "total_unknown_color_pixels": 175,
+      "unknown_colors": [
+        {
+          "rgb": [
+            2,
+            2,
+            0
+          ],
+          "encoded": 131584,
+          "pixel_count": 3,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            2,
+            2,
+            2
+          ],
+          "encoded": 131586,
+          "pixel_count": 5,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            5,
+            5,
+            0
+          ],
+          "encoded": 328960,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            8,
+            8,
+            8
+          ],
+          "encoded": 526344,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            15,
+            15,
+            15
+          ],
+          "encoded": 986895,
+          "pixel_count": 2,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            18,
+            18,
+            0
+          ],
+          "encoded": 1184256,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            26,
+            26,
+            0
+          ],
+          "encoded": 1710592,
+          "pixel_count": 15,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            26,
+            26,
+            26
+          ],
+          "encoded": 1710618,
+          "pixel_count": 2,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            29,
+            29,
+            0
+          ],
+          "encoded": 1907968,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            36,
+            36,
+            36
+          ],
+          "encoded": 2368548,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            47,
+            47,
+            0
+          ],
+          "encoded": 3092224,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            48,
+            48,
+            0
+          ],
+          "encoded": 3158016,
+          "pixel_count": 3,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            48,
+            48,
+            48
+          ],
+          "encoded": 3158064,
+          "pixel_count": 4,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            50,
+            50,
+            0
+          ],
+          "encoded": 3289600,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            50,
+            50,
+            50
+          ],
+          "encoded": 3289650,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            51,
+            51,
+            0
+          ],
+          "encoded": 3355392,
+          "pixel_count": 14,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            51,
+            51,
+            51
+          ],
+          "encoded": 3355443,
+          "pixel_count": 2,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            60,
+            60,
+            0
+          ],
+          "encoded": 3947520,
+          "pixel_count": 2,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            63,
+            63,
+            63
+          ],
+          "encoded": 4144959,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            77,
+            77,
+            0
+          ],
+          "encoded": 5065984,
+          "pixel_count": 14,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            77,
+            77,
+            77
+          ],
+          "encoded": 5066061,
+          "pixel_count": 4,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            92,
+            92,
+            92
+          ],
+          "encoded": 6052956,
+          "pixel_count": 3,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            102,
+            102,
+            0
+          ],
+          "encoded": 6710784,
+          "pixel_count": 5,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            108,
+            108,
+            0
+          ],
+          "encoded": 7105536,
+          "pixel_count": 2,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            110,
+            110,
+            110
+          ],
+          "encoded": 7237230,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            111,
+            111,
+            0
+          ],
+          "encoded": 7302912,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            113,
+            113,
+            113
+          ],
+          "encoded": 7434609,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            116,
+            116,
+            116
+          ],
+          "encoded": 7631988,
+          "pixel_count": 2,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            125,
+            125,
+            125
+          ],
+          "encoded": 8224125,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            128,
+            128,
+            3
+          ],
+          "encoded": 8421379,
+          "pixel_count": 4,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            128,
+            128,
+            6
+          ],
+          "encoded": 8421382,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            128,
+            128,
+            21
+          ],
+          "encoded": 8421397,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            128,
+            128,
+            26
+          ],
+          "encoded": 8421402,
+          "pixel_count": 14,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            128,
+            128,
+            30
+          ],
+          "encoded": 8421406,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            128,
+            128,
+            50
+          ],
+          "encoded": 8421426,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            128,
+            128,
+            51
+          ],
+          "encoded": 8421427,
+          "pixel_count": 21,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            128,
+            128,
+            54
+          ],
+          "encoded": 8421430,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            128,
+            128,
+            63
+          ],
+          "encoded": 8421439,
+          "pixel_count": 2,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            128,
+            128,
+            68
+          ],
+          "encoded": 8421444,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            128,
+            128,
+            69
+          ],
+          "encoded": 8421445,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            128,
+            128,
+            75
+          ],
+          "encoded": 8421451,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            128,
+            128,
+            77
+          ],
+          "encoded": 8421453,
+          "pixel_count": 5,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            128,
+            128,
+            78
+          ],
+          "encoded": 8421454,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            128,
+            128,
+            86
+          ],
+          "encoded": 8421462,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            128,
+            128,
+            92
+          ],
+          "encoded": 8421468,
+          "pixel_count": 2,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            128,
+            128,
+            102
+          ],
+          "encoded": 8421478,
+          "pixel_count": 12,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            128,
+            128,
+            104
+          ],
+          "encoded": 8421480,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            128,
+            128,
+            113
+          ],
+          "encoded": 8421489,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            128,
+            128,
+            123
+          ],
+          "encoded": 8421499,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            128,
+            128,
+            126
+          ],
+          "encoded": 8421502,
+          "pixel_count": 2,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            136,
+            136,
+            15
+          ],
+          "encoded": 8947727,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            138,
+            138,
+            20
+          ],
+          "encoded": 9079316,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            154,
+            154,
+            51
+          ],
+          "encoded": 10132019,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            171,
+            171,
+            86
+          ],
+          "encoded": 11250518,
+          "pixel_count": 1,
+          "image_count": 1
+        },
+        {
+          "rgb": [
+            191,
+            191,
+            126
+          ],
+          "encoded": 12566398,
+          "pixel_count": 1,
+          "image_count": 1
+        }
+      ],
+      "num_unknown_colors": 55,
+      "original_class_stats": {
+        "Animal": {
+          "pixel_count": 9227,
+          "image_count": 10
+        },
+        "Archway": {
+          "pixel_count": 33968,
+          "image_count": 25
+        },
+        "Bicyclist": {
+          "pixel_count": 1000137,
+          "image_count": 137
+        },
+        "Bridge": {
+          "pixel_count": 90470,
+          "image_count": 3
+        },
+        "Building": {
+          "pixel_count": 36615069,
+          "image_count": 226
+        },
+        "Car": {
+          "pixel_count": 6043741,
+          "image_count": 220
+        },
+        "CartLuggagePram": {
+          "pixel_count": 53306,
+          "image_count": 92
+        },
+        "Child": {
+          "pixel_count": 42074,
+          "image_count": 38
+        },
+        "Column_Pole": {
+          "pixel_count": 1452350,
+          "image_count": 232
+        },
+        "Fence": {
+          "pixel_count": 1779301,
+          "image_count": 96
+        },
+        "LaneMkgsDriv": {
+          "pixel_count": 2294790,
+          "image_count": 231
+        },
+        "LaneMkgsNonDriv": {
+          "pixel_count": 4308,
+          "image_count": 5
+        },
+        "Misc_Text": {
+          "pixel_count": 755379,
+          "image_count": 198
+        },
+        "MotorcycleScooter": {
+          "pixel_count": 30257,
+          "image_count": 4
+        },
+        "OtherMoving": {
+          "pixel_count": 483681,
+          "image_count": 134
+        },
+        "ParkingBlock": {
+          "pixel_count": 553125,
+          "image_count": 62
+        },
+        "Pedestrian": {
+          "pixel_count": 1097196,
+          "image_count": 218
+        },
+        "Road": {
+          "pixel_count": 39532702,
+          "image_count": 232
+        },
+        "RoadShoulder": {
+          "pixel_count": 340179,
+          "image_count": 13
+        },
+        "Sidewalk": {
+          "pixel_count": 9212977,
+          "image_count": 224
+        },
+        "SignSymbol": {
+          "pixel_count": 167219,
+          "image_count": 122
+        },
+        "Sky": {
+          "pixel_count": 27392248,
+          "image_count": 232
+        },
+        "SUVPickupTruck": {
+          "pixel_count": 1538591,
+          "image_count": 140
+        },
+        "TrafficCone": {
+          "pixel_count": 1581,
+          "image_count": 3
+        },
+        "TrafficLight": {
+          "pixel_count": 586715,
+          "image_count": 172
+        },
+        "Train": {
+          "pixel_count": 0,
+          "image_count": 0
+        },
+        "Tree": {
+          "pixel_count": 17685203,
+          "image_count": 216
+        },
+        "Truck_Bus": {
+          "pixel_count": 1835435,
+          "image_count": 70
+        },
+        "Tunnel": {
+          "pixel_count": 0,
+          "image_count": 0
+        },
+        "VegetationMisc": {
+          "pixel_count": 951959,
+          "image_count": 94
+        },
+        "Void": {
+          "pixel_count": 6198327,
+          "image_count": 232
+        },
+        "Wall": {
+          "pixel_count": 2576710,
+          "image_count": 158
+        }
+      },
+      "target_class_stats": {
+        "Sky": {
+          "class_id": 0,
+          "pixel_count": 27392248,
+          "image_count": 232
+        },
+        "Building": {
+          "class_id": 1,
+          "pixel_count": 36615069,
+          "image_count": 226
+        },
+        "Pole": {
+          "class_id": 2,
+          "pixel_count": 1452350,
+          "image_count": 232
+        },
+        "Road": {
+          "class_id": 3,
+          "pixel_count": 39532702,
+          "image_count": 232
+        },
+        "Sidewalk": {
+          "class_id": 4,
+          "pixel_count": 9212977,
+          "image_count": 224
+        },
+        "Tree": {
+          "class_id": 5,
+          "pixel_count": 17685203,
+          "image_count": 216
+        },
+        "SignSymbol": {
+          "class_id": 6,
+          "pixel_count": 167219,
+          "image_count": 122
+        },
+        "Fence": {
+          "class_id": 7,
+          "pixel_count": 1779301,
+          "image_count": 96
+        },
+        "Car": {
+          "class_id": 8,
+          "pixel_count": 6043741,
+          "image_count": 220
+        },
+        "Pedestrian": {
+          "class_id": 9,
+          "pixel_count": 1097196,
+          "image_count": 218
+        },
+        "Bicyclist": {
+          "class_id": 10,
+          "pixel_count": 1000137,
+          "image_count": 137
+        },
+        "ignore": {
+          "class_id": 255,
+          "pixel_count": 18380257,
+          "image_count": 232
+        }
+      }
+    }
+  ],
+  "global_summary": {
+    "total_original_pixels": 484531200,
+    "total_converted_pixels": 484531200,
+    "original_pixel_sum_from_classes": 484531025,
+    "target_pixel_sum_from_classes": 484531200,
+    "pixel_total_consistent": false,
+    "total_unknown_color_pixels": 175,
+    "num_unknown_colors": 55,
+    "unknown_colors": [
+      {
+        "rgb": [
+          2,
+          2,
+          0
+        ],
+        "encoded": 131584,
+        "pixel_count": 3,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          2,
+          2,
+          2
+        ],
+        "encoded": 131586,
+        "pixel_count": 5,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          5,
+          5,
+          0
+        ],
+        "encoded": 328960,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          8,
+          8,
+          8
+        ],
+        "encoded": 526344,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          15,
+          15,
+          15
+        ],
+        "encoded": 986895,
+        "pixel_count": 2,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          18,
+          18,
+          0
+        ],
+        "encoded": 1184256,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          26,
+          26,
+          0
+        ],
+        "encoded": 1710592,
+        "pixel_count": 15,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          26,
+          26,
+          26
+        ],
+        "encoded": 1710618,
+        "pixel_count": 2,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          29,
+          29,
+          0
+        ],
+        "encoded": 1907968,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          36,
+          36,
+          36
+        ],
+        "encoded": 2368548,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          47,
+          47,
+          0
+        ],
+        "encoded": 3092224,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          48,
+          48,
+          0
+        ],
+        "encoded": 3158016,
+        "pixel_count": 3,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          48,
+          48,
+          48
+        ],
+        "encoded": 3158064,
+        "pixel_count": 4,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          50,
+          50,
+          0
+        ],
+        "encoded": 3289600,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          50,
+          50,
+          50
+        ],
+        "encoded": 3289650,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          51,
+          51,
+          0
+        ],
+        "encoded": 3355392,
+        "pixel_count": 14,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          51,
+          51,
+          51
+        ],
+        "encoded": 3355443,
+        "pixel_count": 2,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          60,
+          60,
+          0
+        ],
+        "encoded": 3947520,
+        "pixel_count": 2,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          63,
+          63,
+          63
+        ],
+        "encoded": 4144959,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          77,
+          77,
+          0
+        ],
+        "encoded": 5065984,
+        "pixel_count": 14,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          77,
+          77,
+          77
+        ],
+        "encoded": 5066061,
+        "pixel_count": 4,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          92,
+          92,
+          92
+        ],
+        "encoded": 6052956,
+        "pixel_count": 3,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          102,
+          102,
+          0
+        ],
+        "encoded": 6710784,
+        "pixel_count": 5,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          108,
+          108,
+          0
+        ],
+        "encoded": 7105536,
+        "pixel_count": 2,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          110,
+          110,
+          110
+        ],
+        "encoded": 7237230,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          111,
+          111,
+          0
+        ],
+        "encoded": 7302912,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          113,
+          113,
+          113
+        ],
+        "encoded": 7434609,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          116,
+          116,
+          116
+        ],
+        "encoded": 7631988,
+        "pixel_count": 2,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          125,
+          125,
+          125
+        ],
+        "encoded": 8224125,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          128,
+          128,
+          3
+        ],
+        "encoded": 8421379,
+        "pixel_count": 4,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          128,
+          128,
+          6
+        ],
+        "encoded": 8421382,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          128,
+          128,
+          21
+        ],
+        "encoded": 8421397,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          128,
+          128,
+          26
+        ],
+        "encoded": 8421402,
+        "pixel_count": 14,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          128,
+          128,
+          30
+        ],
+        "encoded": 8421406,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          128,
+          128,
+          50
+        ],
+        "encoded": 8421426,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          128,
+          128,
+          51
+        ],
+        "encoded": 8421427,
+        "pixel_count": 21,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          128,
+          128,
+          54
+        ],
+        "encoded": 8421430,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          128,
+          128,
+          63
+        ],
+        "encoded": 8421439,
+        "pixel_count": 2,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          128,
+          128,
+          68
+        ],
+        "encoded": 8421444,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          128,
+          128,
+          69
+        ],
+        "encoded": 8421445,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          128,
+          128,
+          75
+        ],
+        "encoded": 8421451,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          128,
+          128,
+          77
+        ],
+        "encoded": 8421453,
+        "pixel_count": 5,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          128,
+          128,
+          78
+        ],
+        "encoded": 8421454,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          128,
+          128,
+          86
+        ],
+        "encoded": 8421462,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          128,
+          128,
+          92
+        ],
+        "encoded": 8421468,
+        "pixel_count": 2,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          128,
+          128,
+          102
+        ],
+        "encoded": 8421478,
+        "pixel_count": 12,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          128,
+          128,
+          104
+        ],
+        "encoded": 8421480,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          128,
+          128,
+          113
+        ],
+        "encoded": 8421489,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          128,
+          128,
+          123
+        ],
+        "encoded": 8421499,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          128,
+          128,
+          126
+        ],
+        "encoded": 8421502,
+        "pixel_count": 2,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          136,
+          136,
+          15
+        ],
+        "encoded": 8947727,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          138,
+          138,
+          20
+        ],
+        "encoded": 9079316,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          154,
+          154,
+          51
+        ],
+        "encoded": 10132019,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          171,
+          171,
+          86
+        ],
+        "encoded": 11250518,
+        "pixel_count": 1,
+        "image_count": 1
+      },
+      {
+        "rgb": [
+          191,
+          191,
+          126
+        ],
+        "encoded": 12566398,
+        "pixel_count": 1,
+        "image_count": 1
+      }
+    ],
+    "original_class_stats": {
+      "Animal": {
+        "pixel_count": 23564,
+        "image_count": 26
+      },
+      "Archway": {
+        "pixel_count": 310760,
+        "image_count": 114
+      },
+      "Bicyclist": {
+        "pixel_count": 2542545,
+        "image_count": 365
+      },
+      "Bridge": {
+        "pixel_count": 218198,
+        "image_count": 10
+      },
+      "Building": {
+        "pixel_count": 110302864,
+        "image_count": 687
+      },
+      "Car": {
+        "pixel_count": 16496593,
+        "image_count": 643
+      },
+      "CartLuggagePram": {
+        "pixel_count": 145928,
+        "image_count": 243
+      },
+      "Child": {
+        "pixel_count": 136206,
+        "image_count": 156
+      },
+      "Column_Pole": {
+        "pixel_count": 4782984,
+        "image_count": 699
+      },
+      "Fence": {
+        "pixel_count": 6921061,
+        "image_count": 364
+      },
+      "LaneMkgsDriv": {
+        "pixel_count": 8242265,
+        "image_count": 696
+      },
+      "LaneMkgsNonDriv": {
+        "pixel_count": 66667,
+        "image_count": 21
+      },
+      "Misc_Text": {
+        "pixel_count": 2844411,
+        "image_count": 599
+      },
+      "MotorcycleScooter": {
+        "pixel_count": 48677,
+        "image_count": 14
+      },
+      "OtherMoving": {
+        "pixel_count": 1933487,
+        "image_count": 435
+      },
+      "ParkingBlock": {
+        "pixel_count": 1620521,
+        "image_count": 189
+      },
+      "Pedestrian": {
+        "pixel_count": 3097211,
+        "image_count": 640
+      },
+      "Road": {
+        "pixel_count": 132226796,
+        "image_count": 701
+      },
+      "RoadShoulder": {
+        "pixel_count": 1236703,
+        "image_count": 55
+      },
+      "Sidewalk": {
+        "pixel_count": 30757190,
+        "image_count": 672
+      },
+      "SignSymbol": {
+        "pixel_count": 574244,
+        "image_count": 419
+      },
+      "Sky": {
+        "pixel_count": 76801167,
+        "image_count": 699
+      },
+      "SUVPickupTruck": {
+        "pixel_count": 3401178,
+        "image_count": 304
+      },
+      "TrafficCone": {
+        "pixel_count": 15758,
+        "image_count": 20
+      },
+      "TrafficLight": {
+        "pixel_count": 1805592,
+        "image_count": 471
+      },
+      "Train": {
+        "pixel_count": 0,
+        "image_count": 0
+      },
+      "Tree": {
+        "pixel_count": 50564119,
+        "image_count": 637
+      },
+      "Truck_Bus": {
+        "pixel_count": 2605699,
+        "image_count": 184
+      },
+      "Tunnel": {
+        "pixel_count": 4,
+        "image_count": 1
+      },
+      "VegetationMisc": {
+        "pixel_count": 3694554,
+        "image_count": 292
+      },
+      "Void": {
+        "pixel_count": 14572187,
+        "image_count": 701
+      },
+      "Wall": {
+        "pixel_count": 6541892,
+        "image_count": 470
+      }
+    },
+    "target_class_stats": {
+      "Sky": {
+        "class_id": 0,
+        "pixel_count": 76801167,
+        "image_count": 699
+      },
+      "Building": {
+        "class_id": 1,
+        "pixel_count": 110302864,
+        "image_count": 687
+      },
+      "Pole": {
+        "class_id": 2,
+        "pixel_count": 4782984,
+        "image_count": 699
+      },
+      "Road": {
+        "class_id": 3,
+        "pixel_count": 132226796,
+        "image_count": 701
+      },
+      "Sidewalk": {
+        "class_id": 4,
+        "pixel_count": 30757190,
+        "image_count": 672
+      },
+      "Tree": {
+        "class_id": 5,
+        "pixel_count": 50564119,
+        "image_count": 637
+      },
+      "SignSymbol": {
+        "class_id": 6,
+        "pixel_count": 574244,
+        "image_count": 419
+      },
+      "Fence": {
+        "class_id": 7,
+        "pixel_count": 6921061,
+        "image_count": 364
+      },
+      "Car": {
+        "class_id": 8,
+        "pixel_count": 16496593,
+        "image_count": 643
+      },
+      "Pedestrian": {
+        "class_id": 9,
+        "pixel_count": 3097211,
+        "image_count": 640
+      },
+      "Bicyclist": {
+        "class_id": 10,
+        "pixel_count": 2542545,
+        "image_count": 365
+      },
+      "ignore": {
+        "class_id": 255,
+        "pixel_count": 49464426,
+        "image_count": 701
+      }
+    }
+  },
+  "important_training_config": {
+    "num_classes": 11,
+    "ignore_index": 255,
+    "loss": "torch.nn.CrossEntropyLoss(ignore_index=255)",
+    "valid_label_values": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      255
+    ]
+  }
+}
