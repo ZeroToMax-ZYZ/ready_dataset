@@ -1,3 +1,4 @@
 seg_2d_datasets/
 .cache
 .vscode
+.claude
